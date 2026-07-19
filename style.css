@@ -1,0 +1,79 @@
+body{
+    background-image:url("image (9).jpg");
+    background-size:cover;
+
+
+  font-family: 'Segoe .UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+  background-size: cover;
+  padding: 20px;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+*{
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+
+.container {
+  width: 100%;
+  max-width: 400px;
+  margin-left:700px;
+}
+
+h1{
+    color:#213d5b;
+    margin-bottom:20px;
+}
+
+
+.auth-container {
+  background:white;
+  padding:30px 25px;
+  border-radius: 10px;
+  text-align: left;
+}
+
+.auth-container h2{
+  color:#314760;
+  text-align: center;
+  margin-bottom:20px;
+}
+
+input{
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccd6dd;
+  border-radius: 6px;
+  font-size: 16px;
+  transition: border-color 0.3s ease;
+}
+
+input:focus {
+  border-color:#007BFF;
+  outline: none;
+}
+
+
+button{
+background-color:#007BFF;
+color:white;
+border: none;
+padding: 12px;
+border-radius: 6px;
+font-size: 16px;
+width: 100%;
+margin-top: 10px;
+transition: background-color 0.3s ease;
+
+}
+
+button:hover{
+    background:#3265d8;
+}
